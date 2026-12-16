@@ -11,20 +11,29 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  
+  background(96, 132, 191)
   // The ground
+ fill(230, 255, 254)
   rect(0, 300, 400, 100);  
-
+  
   // The sun
+  fill(255, 219, 112)
   ellipse(80, 64, 100, 100);  
 
+
   // The snowman
+  fill(255, 245, 237)
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
-  
+  //bow tie
+fill(224, 108, 13)
+triangle(173, 143, 176, 162, 193, 152)
+ellipse(197, 151, 20, 17)
+triangle(215, 146, 216, 157, 204, 150 )
 
 }
+
 
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
